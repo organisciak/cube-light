@@ -17,7 +17,7 @@ The combs had either 5 or 6 clips on them - my 3d printer (nor most?) doesn't ha
 | `strut6-u24.stl` | 6 | 254 mm | U, six clips |
 | `strut6-c24.stl` | 6 | 260 mm | C, six clips |
 
-All are 2.4 mm thick with a 1.1 mm pocket (sized for the squishy stranded
+All are 2.4 mm thick with a 1.2 mm pocket (sized for the squishy stranded
 seed-pixel wire, 4.8 × 1.3 mm) and a 1.2 mm bar.
 
 | U clip | C clip |

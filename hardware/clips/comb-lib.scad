@@ -9,10 +9,10 @@
 $fn = 40;
 
 // ---------- locked by fit tests ----------
-// v6 (2026-08-21): pocket tightened 1.2 -> 1.1 after two weeks of real use at
-// 2.4 mm / PETG — held fine but could hold better (v2 sweep already rated 1.1
-// "tighter, better grip"). Override from the CLI: -D slot=1.2 for the old fit.
-slot     = 1.1;    // pocket (v5 was 1.2)
+// 1.2 is the pocket the cube was built with (2.4 mm PETG, a week on the playa).
+// A 1.1 pocket ("tighter, better grip" in the v2 sweep) was drafted but never
+// printed: try it with -D slot=1.1 on a strut2-* coupon first.
+slot     = 1.2;    // pocket
 bar_w    = 1.2;    // bar width in the printed plane
 
 // ---------- clip internals ----------

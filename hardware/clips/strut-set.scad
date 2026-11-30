@@ -18,8 +18,7 @@
 //     openscad -o strut-$p.stl -D 'part="$p"' strut-set.scad
 //   6-clip:           add -D n_clips=6          (254 / 260 mm -> place diagonally)
 //   alternating:      add -D alt=true           (C only: openings flip clip to clip)
-//   v5 pocket (1.2):  add -D slot=1.2           (v6 default is 1.1)
-// v6 exports live in v6/ (see README) so the printed v5 files stay untouched.
+//   tighter pocket:   add -D slot=1.1           (untested; default 1.2 is the built cube)
 //
 // Clip geometry lives in comb-lib.scad (shared with end-strut.scad).
 
@@ -29,7 +28,7 @@ part = "all";   // "all" or one of u06|u10|u16|u24|u32|c06|c10|c16|c24|c32
 alt  = false;   // true: C-combs alternate opening direction along the bar (see comb-lib).
                 // Ignored for U-combs -- their pockets sit beside the bar, so flipping
                 // would zigzag the wires off the grid line.
-                // pocket width: comb-lib's `slot` (v6 = 1.1); -D slot=1.2 for the v5 fit
+                // pocket width: comb-lib's `slot` (1.2, what the cube uses)
 
 bar_width = 1.2;   // standard 1.2; 3.6 is the stiffer option:
                    //   openscad -o strut-w36-<part>.stl -D bar_width=3.6 -D 'part="..."' strut-set.scad
