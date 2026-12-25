@@ -24,6 +24,8 @@ seed-pixel wire, 4.8 × 1.3 mm) and a 1.2 mm bar.
 | --- | --- |
 | ![U clip station](renders/zoom-u.png) | ![C clip station](renders/zoom-c.png) |
 
+Ready-to-print Bambu plates are [on MakerWorld](https://makerworld.com/en/models/3909122-snap-on-struts-for-a-10x10x10-led-bead-light-cube).
+
 ## U or C?
 
 Both grab the same wire; they differ in how they load and hold.
